@@ -1,8 +1,8 @@
-* Home
-* Identification of lncRNAs
-* * Getting transcriptome data
-* * * Quality check and trimming
-* * * Mapping reads to reference genome
-* * * _de novo_ transcriptome assembly
-* * * Getting gene expression counts
-* * Defining lncRNAs
+* [Home](https://github.com/jonbra/NGS-Abel)
+* [Identification of lncRNAs](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs)
+    * [Getting transcriptome data](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs#starting-from-raw-illumina-data)
+    * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)
+    * [Mapping reads to reference genome](link)
+    * [_de novo_ transcriptome assembly](link)
+    * [Getting gene expression counts](link)
+    * [Defining lncRNAs](link)
