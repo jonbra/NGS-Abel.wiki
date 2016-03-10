@@ -6,3 +6,4 @@
     * [_de novo_ transcriptome assembly](link)
     * [Getting gene expression counts](link)
     * [Defining lncRNAs](link)
+* [Scripts](https://github.com/jonbra/NGS-Abel/tree/master/scripts)
