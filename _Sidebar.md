@@ -1,5 +1,5 @@
 * [Home](https://github.com/jonbra/NGS-Abel)
-* [Setting up a project on Abel](https://github.com/jonbra/)
+* [Setting up a project on Abel](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel)
 * [Identification of lncRNAs](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs)
   * [Getting transcriptome data](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs#starting-from-raw-illumina-data)
   * [Defining lncRNAs](link)
