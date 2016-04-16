@@ -1,4 +1,6 @@
 ### What is a project?
+A few sentences on when a new project should be erected, and when you should append on existing projects. I think that a Master thesis or a publication is one single project.
+
 A lot of this is taken from the book: _Bioinformatics Data Skills_ by Vince Buffalo 2015.  
    
 First create a directory for the entire project, e.g. `mkdir MyProject`.  
@@ -24,7 +26,7 @@ MyProject
 │
 │───Scripts
 │
-└───Analysis
+└───Analyses
     │
     ├───FastQC
     │   │   file1.fastqc
