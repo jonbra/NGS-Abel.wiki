@@ -1,8 +1,39 @@
 ### What is a project?
-A lot of this is taken from the book:   
-First create a directory for the entire project, e.g. `mkdir MyProject` 
-RawData
-QC
-Scripts
-Analyses
-README.md
+A lot of this is taken from the book: _Bioinformatics Data Skills_ by Vince Buffalo 2015.  
+   
+First create a directory for the entire project, e.g. `mkdir MyProject`.  
+Inside the directory I usually have the following top level directories: `Data`, `Scripts` and `Analyses`. In addition it is good to have a README file (usually written in Markdown format). Inside the `Data` directory I have at least two directories, `RawSeqs` which contains the unprocessed sequences data as they come straight from the sequencing facility. This data should never be edited or changed in any way. In addition I make one directory for processed sequences called `TrimmedSeqs`. What intermediate files should go under analyses or data?
+
+In the end you might have a directory structure like this:
+
+```
+MyProject
+│   README.md  
+│
+└───Data
+│   │
+│   ├───RawSeqs
+│   │   │   file1.fq.gz
+│   │   │   file2.fq.gz
+│   │   │   ...
+│   │
+│   ├───TrimmedSeqs
+│   │   │   Trimmed_file1.fq.gz
+│   │   │   Trimmed_file2.fq.gz
+│   │   │   ...
+│
+└───Scripts
+│
+└───Analysis
+    │
+    ├───FastQC
+    │   │   file1.fastqc
+    │   │   file2.fastqc
+    │   │   ...
+    │
+    ├───Mapping
+    │   │
+    │   ├───TopHat_out
+    │   │   │   ...
+    │
+```
