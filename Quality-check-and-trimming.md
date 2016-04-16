@@ -31,6 +31,7 @@ done
 ### Trimming
 Remember to start this job with `bash filename` and not `sbatch` as usually on Abel.
 
+NB! Not using the same directory structure as for FastQC above:
 ```
 #!/bin/bash
 array=("7_1_GAGTGG_L006_R1_001.fastq.gz" "6_2_CGTACG_L006_R1_001.fastq.gz" "6_1_GTTTCG_L006_R1_001.fastq.gz" "5_1_GTGGCC_L006_R1_001.fastq.gz" "4_2_GGCTAC_L006_R1_001.fastq.gz" "4_1_TAGCTT_L006_R1_001.fastq.gz" "3_1_GATCAG_L006_R1_001.fastq.gz" "2_2_ACTTGA_L006_R1_001.fastq.gz" "2_1_TTAGGC_L006_R1_001.fastq.gz" "1_2_ATCACG_L006_R1_001.fastq.gz")
