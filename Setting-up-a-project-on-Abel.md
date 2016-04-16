@@ -10,7 +10,7 @@ In the end you might have a directory structure like this:
 MyProject
 │   README.md  
 │
-└───Data
+│───Data
 │   │
 │   ├───RawSeqs
 │   │   │   file1.fq.gz
@@ -22,7 +22,7 @@ MyProject
 │   │   │   Trimmed_file2.fq.gz
 │   │   │   ...
 │
-└───Scripts
+│───Scripts
 │
 └───Analysis
     │
