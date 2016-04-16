@@ -3,9 +3,9 @@ The first thing you should do when getting sequence data, either DNA or RNA, is 
 
 The easiest way to run Fastqc is simply `fastqc *.fastq.gz` inside the sequence folder (given that your sequences end with `fastq.gz`. 
 
-But I recommend that you keep the raw sequence data in a separate folder named `raw_data` and that you make a folder called `QC` with the sub-folders `Fastqc` and `Trimmomatic` for Fastqc and trimming.  
+But I recommend that you keep the raw sequence data in a separate folder named `RawSeqs` and that you make a folder called `FastQC` and `TrimmedSeqs` for Fastqc and trimming. See [here](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel) for more on organizing directories in a project. 
 
-If you have a lot of sequence libraries it is wise to start Fastqc as a slurm-job. This script loops over all the files ending with `.fastq.gz` and runs fastqc. Here I assume that you are in a folder (preferably called `scripts`) which is on the same level as the `raw_data` and `QC` folder. Paste this text into a file called `fastqc_loop.slurm` and run it with `sbatch fastqc_loop.slurm`:
+If you have a lot of sequence libraries it is wise to start Fastqc as a slurm-job. This script loops over all the files ending with `.fastq.gz` and runs fastqc. Here I assume that you are in a folder (preferably called `Scripts`) which is on the same level as the `raw_data` and `QC` folder. Paste this text into a file called `fastqc_loop.slurm` and run it with `sbatch fastqc_loop.slurm`:
 
 ```
 #!/bin/sh
