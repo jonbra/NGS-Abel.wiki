@@ -5,7 +5,7 @@ The easiest way to run Fastqc is simply `fastqc *.fastq.gz` inside the sequence 
 
 But I recommend that you keep the raw sequence data in a separate folder named `RawSeqs` and that you make a folder called `FastQC` and `TrimmedSeqs` for Fastqc and trimming. See [here](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel) for more on organizing directories in a project. 
 
-If you have a lot of sequence libraries it is wise to start Fastqc as a slurm-job. This script loops over all the files ending with `.fastq.gz` and runs fastqc. Here I assume that you are in a folder (preferably called `Scripts`) which is on the same level as the `raw_data` and `QC` folder. Paste this text into a file called `fastqc_loop.slurm` and run it with `sbatch fastqc_loop.slurm`:
+If you have a lot of sequence libraries it is wise to start Fastqc as a slurm-job. This script loops over all the files ending with `.fastq.gz` and runs fastqc. Here I assume that you are in a folder (preferably called `Scripts`) which is on the same level as the `SequenceData` and `Analyses` folder. Paste this text into a file called `fastqc_loop.slurm` and run it with `sbatch fastqc_loop.slurm`:
 
 ```
 #!/bin/sh
@@ -22,9 +22,9 @@ set -o errexit
 
 module load fastqc
 
-for i in ../raw_data/*.fastq.gz
+for i in ../SequenceData/RawSeqs/*.fq.gz
 do
-        fastqc -o ../QC/Fastqc/ $i
+        fastqc -o ../Analyses/FastQC/ $i
 done
 ```
 
