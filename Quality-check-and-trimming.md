@@ -29,7 +29,7 @@ done
 ```
 
 ### Trimming
-Remember to start this job with `bash filename` and not `sbatch` as usually on Abel.
+Remember to start this job with `bash` and not `sbatch` as usually on Abel.
 
 NB! Not using the same directory structure as for FastQC above:
 ```
