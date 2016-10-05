@@ -1,7 +1,7 @@
 ### Quality check - Fastqc
-The first thing you should do when getting sequence data, either DNA or RNA, is to run [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) to check the quality of the reads, presence of sequencing adaptors, GC-content etc. Fastqc is available on Abel via `module load fastqc`.  
+The first thing you should do when getting sequence data, either DNA or RNA, is to run a tool such as [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) to check the quality of the reads, presence of sequencing adaptors, GC-content etc. Fastqc is available on Abel via `module load fastqc`.  
 
-The easiest way to run Fastqc is simply `fastqc *.fastq.gz` inside the sequence folder (given that your sequences end with `fastq.gz`. 
+The easiest way to run Fastqc is simply `fastqc *.fastq.gz` inside the sequence folder (given that your sequences end with `fastq.gz`). 
 
 But I recommend that you keep the raw sequence data in a separate folder named `RawSeqs` and that you make a folder called `FastQC` and `TrimmedSeqs` for Fastqc and trimming. See [here](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel) for more on organizing directories in a project. 
 
