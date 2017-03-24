@@ -2,7 +2,7 @@
 * [Setting up a project on Abel](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel)
 * Working with RNA-Seq data  
   * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)  
-  * [_de novo_ transcriptome assembly](link)
+  * [_de novo_ transcriptome assembly](https://github.com/jonbra/NGS-Abel/wiki/de-novo-transcriptome-assembly)
   * [Mapping reads to reference genome](link)
   * [Getting gene expression counts](link)
   * [Differential gene expression analysis](link)
