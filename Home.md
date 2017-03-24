@@ -6,7 +6,7 @@ Here are some of the scripts and pipelines we use in our group for working on th
 
 See the [Abel web pages](http://www.uio.no/english/services/it/research/hpc/abel/help/access/) for how to get access. 
 
-NB! Some scripts have not been updated for a while, and I cannot guarantee there are no errors. Please leave a comment if you find room for improvement.
+NB! Some scripts have not been updated for a while, and I cannot guarantee there are no errors. Please file an issue if you find room for improvement.
 
 ### Table of contents
 * [Home](https://github.com/jonbra/NGS-Abel/wiki)
