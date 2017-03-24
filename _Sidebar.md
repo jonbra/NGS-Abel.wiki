@@ -1,4 +1,4 @@
-* [Home](https://github.com/jonbra/NGS-Abel)
+* [Home](https://github.com/jonbra/NGS-Abel/wiki)
 * [Setting up a project on Abel](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel)
 * Working with RNA-Seq data  
   * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)  
