@@ -4,6 +4,10 @@
 - [Job scripts](#job-scripts)
 
 ## Basic usage
+Log into Abel (<i>username</i> can be skipped if on your own computer)
+<pre>
+ssh <i>username</i>@abel.uio.no
+</pre>
 Check available and used disk space
 
     dusage
