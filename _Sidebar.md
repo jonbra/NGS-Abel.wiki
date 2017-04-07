@@ -1,6 +1,6 @@
 * [Home](https://github.com/jonbra/NGS-Abel/wiki)
 * [Setting up a project on Abel](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel)
-  * [Abel cheat sheet](link)
+  * [Abel cheat sheet](https://github.com/jonbra/NGS-Abel/wiki/Abel-cheat-sheet)
 * Working with RNA-Seq data  
   * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)  
   * [_de novo_ transcriptome assembly](https://github.com/jonbra/NGS-Abel/wiki/de-novo-transcriptome-assembly)
