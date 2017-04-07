@@ -10,6 +10,7 @@ NB! Some scripts have not been updated for a while, and I cannot guarantee there
 
 ### Table of contents
 * [Home](https://github.com/jonbra/NGS-Abel/wiki)
+  * [Abel cheat sheet](https://github.com/jonbra/NGS-Abel/wiki/Abel-cheat-sheet)
 * [Setting up a project on Abel](https://github.com/jonbra/NGS-Abel/wiki/Setting-up-a-project-on-Abel)
 * Working with RNA-Seq data  
   * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)  
