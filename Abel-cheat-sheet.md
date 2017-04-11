@@ -2,6 +2,7 @@
 - [Basic usage](#basic-usage)
 - [Modules](#modules)  
 - [Job scripts](#job-scripts)
+- [Python modules](#python-modules)
 
 ## Basic usage
 Log on to Abel (<i>username</i> can be skipped if on your own computer)
@@ -49,3 +50,17 @@ module purge
 
 ## Job scripts
 [Top](#contents)  
+
+## Pyhton modules
+[Top](#contents) 
+Check installed packages
+<pre>
+pip list
+</pre>
+
+Install package
+<pre>
+module load python2
+pip install --user <package name>
+</pre>
+ 
