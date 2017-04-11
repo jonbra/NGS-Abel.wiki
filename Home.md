@@ -16,7 +16,7 @@ NB! Some scripts have not been updated for a while, and I cannot guarantee there
   * [Quality check and trimming](https://github.com/jonbra/NGS-Abel/wiki/Quality-check-and-trimming)  
   * [_de novo_ transcriptome assembly](https://github.com/jonbra/NGS-Abel/wiki/de-novo-transcriptome-assembly)
   * [Mapping reads to reference genome](link)
-  * [Getting gene expression counts](link)
+  * [Getting gene expression counts](https://github.com/jonbra/NGS-Abel/wiki/Counting-gene-expression)
   * [Differential gene expression analysis](link)
 * [Identification of lncRNAs](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs)
   * [Getting transcriptome data](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs#starting-from-raw-illumina-data)
