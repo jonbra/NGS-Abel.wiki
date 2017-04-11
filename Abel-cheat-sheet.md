@@ -61,6 +61,6 @@ pip list
 Install package
 <pre>
 module load python2
-pip install --user _package name_
+pip install --user <i>package name</i>
 </pre>
  
