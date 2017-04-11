@@ -51,7 +51,7 @@ module purge
 ## Job scripts
 [Top](#contents)  
 
-## Pyhton modules
+## Python modules
 [Top](#contents) 
 Check installed packages
 <pre>
@@ -61,6 +61,6 @@ pip list
 Install package
 <pre>
 module load python2
-pip install --user <package name>
+pip install --user _package name_
 </pre>
  
