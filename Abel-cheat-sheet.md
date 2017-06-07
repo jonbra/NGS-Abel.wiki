@@ -29,6 +29,23 @@ Submit a job
 <pre>
 sbatch <i>job script</i>
 </pre>
+
+See which projects you are a member of
+<pre>
+projects
+</pre>
+
+See project report (how many cpu hours available and how many you have used)
+<pre>
+cost
+</pre>
+
+And personal usage
+<pre>
+cost -u <i> username </i>
+</pre>
+
+
 [Top](#contents)      
 
 ## Modules
