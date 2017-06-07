@@ -2,6 +2,7 @@
 - [Basic usage](#basic-usage)
 - [Modules](#modules)  
 - [Job scripts](#job-scripts)
+- [Projects](#projects)
 - [Python modules](#python-modules)
 
 ## Basic usage
@@ -30,22 +31,6 @@ Submit a job
 sbatch <i>job script</i>
 </pre>
 
-See which projects you are a member of
-<pre>
-projects
-</pre>
-
-See project report (how many cpu hours available and how many you have used)
-<pre>
-cost
-</pre>
-
-And personal usage
-<pre>
-cost -u <i> username </i>
-</pre>
-
-
 [Top](#contents)      
 
 ## Modules
@@ -66,6 +51,23 @@ module purge
 [Top](#contents)  
 
 ## Job scripts
+[Top](#contents)  
+
+## Projects
+See which projects you are a member of
+<pre>
+projects
+</pre>
+
+See project report (how many cpu hours available and how many you have used)
+<pre>
+cost
+</pre>
+
+And personal usage
+<pre>
+cost -u <i> username </i>
+</pre>
 [Top](#contents)  
 
 ## Python modules
