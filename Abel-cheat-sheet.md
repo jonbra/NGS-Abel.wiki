@@ -50,8 +50,48 @@ module purge
 ```
 [Top](#contents)  
 
-## Job scripts
+## Job scripts (more on job scripts [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html))
 [Top](#contents)  
+ 
+Example of a job script (usually stored with the `.slurm` extension. Executed with the `sbatch` command).
+```
+#!/bin/bash
+
+# Job name:
+#SBATCH --job-name=YourJobname
+#
+# Project:
+#SBATCH --account=YourProject
+#
+# Wall clock limit (max run time allocated):
+#SBATCH --time=hh:mm:ss
+#
+# Max memory usage (size in megabytes (M) or gigabytes (G)):
+#SBATCH --mem-per-cpu=Size
+
+## Set up job environment:
+source /cluster/bin/jobsetup
+module purge   # clear any inherited modules
+set -o errexit # exit on errors
+
+## Load necessary modules/programs (run module avail to see available modules):
+module load MyModule1
+module load MyModule2
+
+## Copy input files to the work directory:
+cp MyInputFile $SCRATCH
+
+## Make sure the results are copied back to the submit directory:
+chkfile MyResultFile
+
+## Can use cleanup instead of chkfile:
+cleanup "cp $SCRATCH/outputfile /some/other/directory/newName"
+
+## Do some work:
+cd $SCRATCH
+YourCommands
+```
+
 
 ## Projects
 See which projects you are a member of
