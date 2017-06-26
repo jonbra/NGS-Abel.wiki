@@ -5,6 +5,7 @@
 - [Projects](#projects)
 - [Python modules](#python-modules)
 - [Perl modules](#perl-modules)
+- [R packages](#r-packages)
 
 ## Basic usage
 Log on to Abel (<i>username</i> can be skipped if on your own computer)
@@ -186,6 +187,36 @@ Tip: automatically set up the environment. Add this to your `$HOME/.bash_login` 
 module load perlmodules
 export PERL_CPANM_HOME=/tmp/cpanm_$USER
 eval $(perl -Mlocal::lib)
+</pre>
+
+[Top](#contents) 
+
+## R packages
+[See more info here](http://www.uio.no/english/services/it/research/hpc/abel/help/software/R.html)
+
+List R versions available
+<pre>
+module avail R
+</pre>
+
+Get access to R
+<pre>
+module load R/version
+</pre>
+
+Running R as a script
+<pre>
+R CMD BATCH yourscript.R
+</pre>
+
+List installed packages (first run R)
+<pre>
+library()
+</pre>
+
+Installing packages
+<pre>
+install.packages("<i>PackageName</i>")
 </pre>
 
 [Top](#contents) 
