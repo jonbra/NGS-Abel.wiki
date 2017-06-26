@@ -4,6 +4,7 @@
 - [Job scripts](#job-scripts)
 - [Projects](#projects)
 - [Python modules](#python-modules)
+- [Perl modules](#perl-modules)
 
 ## Basic usage
 Log on to Abel (<i>username</i> can be skipped if on your own computer)
@@ -73,8 +74,8 @@ module help <i>modulename</i>
 
 [Top](#contents)  
 
-## Job scripts (more on job scripts [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html))
-[Top](#contents)  
+## Job scripts 
+More on job scripts [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html)  
  
 Example of a job script (usually stored with the `.slurm` extension. Executed with the `sbatch` command).
 ```
@@ -115,7 +116,7 @@ cd $SCRATCH
 YourCommands
 ```
 
-
+[Top](#contents)  
 ## Projects
 See which projects you are a member of
 <pre>
@@ -134,7 +135,7 @@ cost -u <i> username </i>
 [Top](#contents)  
 
 ## Python modules
-[Top](#contents) 
+
 Check installed packages
 <pre>
 pip list
@@ -145,4 +146,46 @@ Install package
 module load python2
 pip install --user <i>package name</i>
 </pre>
- 
+  
+[Top](#contents) 
+
+## Perl modules
+[See also here](https://www.uio.no/english/services/it/research/hpc/abel/help/software/Perl_modules.html)
+
+See documentation
+<pre>
+perldoc <i>Modulename</i>
+</pre>
+
+List perl modules already installed on Abel
+<pre>
+module avail <i>perlmodules</i>
+</pre>
+
+Get access to the installed perl modules
+<pre>
+module load <i>perlmodules/version</i>
+</pre>
+
+#### Install your own Perl modules (from CPAN)
+First
+<pre>
+module load perlmodules  # To get access to the local::lib module
+eval $(perl -Mlocal::lib)
+</pre>
+
+Install packages
+<pre>
+export PERL_CPANM_HOME=/tmp/cpanm_$USER
+cpanm --help       # Get usage help
+cpanm Module::Name # Install Module::Name
+</pre>
+
+Tip: automatically set up the environment. Add this to your `$HOME/.bash_login` file
+<pre>
+module load perlmodules
+export PERL_CPANM_HOME=/tmp/cpanm_$USER
+eval $(perl -Mlocal::lib)
+</pre>
+
+[Top](#contents) 
