@@ -1,3 +1,5 @@
+This is just a small collection of the information found at the [UiO Abel pages](http://www.uio.no/english/services/it/research/hpc/abel/help/).
+
 ## Contents
 - [Basic usage](#basic-usage)
 - [Modules](#modules)  
