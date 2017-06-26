@@ -39,6 +39,22 @@ Checking available modules
 module avail
 ```
 
+Check available version of a specific module
+<pre>
+module avail <i>modulename</i>
+</pre>
+
+Load a module
+<pre>
+module load <i>modulename/version</i>
+</pre>
+
+Unload a module
+<pre>
+module unload <i>modulename/version</i>
+</pre>
+
+
 Checking currently loaded modules
 ```
 module list
@@ -48,6 +64,13 @@ Unload all loaded modules
 ```
 module purge
 ```
+
+See help menu
+<pre>
+module help <i>modulename</i>
+</pre>
+
+
 [Top](#contents)  
 
 ## Job scripts (more on job scripts [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html))
