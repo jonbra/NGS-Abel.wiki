@@ -11,4 +11,4 @@
   * [Getting transcriptome data](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs#starting-from-raw-illumina-data)
   * [Defining lncRNAs](link)
 * [Scripts](https://github.com/jonbra/NGS-Abel/tree/master/scripts)
-* [Useful bioinformatics snipptes](https://github.com/jonbra/NGS-Abel/wiki/bioinf_snippets)
+* [Useful bioinformatics snipptes](https://github.com/jonbra/NGS-Abel/wiki/Useful-bioinformatics-snippets)
