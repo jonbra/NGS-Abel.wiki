@@ -131,9 +131,15 @@ See project report (how many cpu hours available and how many you have used)
 cost
 </pre>
 
-And personal usage
+To specify which project
 <pre>
-cost -u <i> username </i>
+cost -p <i> project name </i>
+</pre>
+
+
+And details on usage
+<pre>
+cost -p <i> project name </i> --detail
 </pre>
 [Top](#contents)  
 
