@@ -35,6 +35,11 @@ Submit a job
 sbatch <i>job script</i>
 </pre>
 
+Job accounting
+<pre>
+sacct -j <i>job id</i>
+</pre>
+
 [Top](#contents)      
 
 ## Modules
