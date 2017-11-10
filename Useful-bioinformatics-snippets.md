@@ -18,4 +18,23 @@ sed -n '5p' file
   
 Insert a string to the beginning of each fasta header:
 
-<script src="https://gist.github.com/jonbra/6ff3ec3f668260d802d01fae278f44a0.js"></script>
+```
+#!/bin/bash
+
+#NOTE: This script overwrites input file!
+
+array=("Species_one.fasta" "Species_two.fasta" "Species_three.fasta")
+
+for FILENAME in "${array[@]}"
+    
+do
+    #Extracts first two words (separated by underscores) and turns it into variable SPECIES_ID
+    SPECIES_ID=$(echo ${FILENAME} | cut -d'_' -f 1,2)
+    
+    #Searches for every occurence of ">" as the first character in a line in FILENAME and replaces with current SPECIES_ID, then overwrites FILENAME
+    sed -i "s/^>/>"$SPECIES_ID"_/g" ${FILENAME}
+    
+    #For every line in FILENAME which starts with ">", replace all spaces with underscores
+    sed -i '/^>/ s/ /_/g' ${FILENAME}
+done
+```
