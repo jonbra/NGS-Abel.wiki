@@ -1,4 +1,4 @@
-NB: there are other, and much more extensive and useful, pages compared to this one. For instance [Stephen Turners Bioinformatics one-liners](https://github.com/stephenturner/oneliners#awk--sed-for-bioinformatics). This page is simply my own collection of frequently used commands. 
+NB: there are other, and much more extensive and useful, pages compared to this one. For instance [Stephen Turners Bioinformatics one-liners](https://github.com/stephenturner/oneliners). This page is simply my own collection of frequently used commands. 
 
 Delete the fasta symbol
 
