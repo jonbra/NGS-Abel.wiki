@@ -16,4 +16,6 @@ Extract a specific line from a file (nr. 5 in this case):
 sed -n '5p' file
 ```
   
-<script src="https://gist.github.com/jonbra/6ff3ec3f668260d802d01fae278f44a0.js?file=add_string_to_fasta_headers.sh "></script>
+Insert a string to the beginning of each fasta header:
+
+<script src="https://gist.github.com/jonbra/6ff3ec3f668260d802d01fae278f44a0.js"></script>
