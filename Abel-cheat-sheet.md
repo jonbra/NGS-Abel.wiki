@@ -29,6 +29,11 @@ Check job queue
 <pre>
 squeue -u <i>username</i>
 </pre>
+
+Monitor the job queue or a running job
+<pre>
+watch squeue -u <i>username</i>
+</pre>
     
 Submit a job
 <pre>
