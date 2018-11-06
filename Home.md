@@ -21,5 +21,5 @@ NB! Some scripts have not been updated for a while, and I cannot guarantee there
 * [Identification of lncRNAs](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs)
   * [Getting transcriptome data](https://github.com/jonbra/NGS-Abel/wiki/Identification-of-lncRNAs#starting-from-raw-illumina-data)
   * [Defining lncRNAs](link)
-* [Scripts](https://github.com/jonbra/NGS-Abel/tree/master/scripts)
+* [Random collection of scripts](https://github.com/jonbra/NGS-Abel/tree/master/scripts)
 * [Useful bioinformatics snipptes](https://github.com/jonbra/NGS-Abel/wiki/Useful-bioinformatics-snippets)
