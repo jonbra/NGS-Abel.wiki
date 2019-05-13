@@ -38,3 +38,8 @@ do
     sed -i '/^>/ s/ /_/g' ${FILENAME}
 done
 ```
+
+List directories and their total file sizes (including sub files and directories)
+```
+du -sh *
+```
